@@ -1,0 +1,12 @@
+{
+  "conversationUrl": "https://chatgpt.com/c/6a020814-cad8-83a2-ba55-7365ee7b4181",
+  "outputDir": "C:/Users/Administrator/Desktop/第二步_逐块生图_块2_上中区域",
+  "expectedCount": 2,
+  "filenames": [
+    "02-1_GPT生成_上中区域_左半块.png",
+    "02-2_GPT生成_上中区域_右半块.png"
+  ],
+  "maxWaitMs": 600000,
+  "pollMs": 5000,
+  "initialWaitMs": 10000
+}

@@ -1,0 +1,19 @@
+{
+  "conversationUrl": "https://chatgpt.com/",
+  "outputDir": "C:/Users/Administrator/Desktop/GPT分块_蜜_初次导出",
+  "expectedCount": 4,
+  "filenames": [
+    "01_GPT生成_顶部区域.png",
+    "02_GPT生成_上中区域.png",
+    "03_GPT生成_下中区域.png",
+    "04_GPT生成_底部区域.png"
+  ],
+  "referenceImagePaths": [
+    "C:/Users/Administrator/Desktop/蜜03-1.jpg"
+  ],
+  "maxWaitMs": 1200000,
+  "pollMs": 10000,
+  "initialWaitMs": 8000,
+  "conversationUrlWaitMs": 90000,
+  "prompt": "请使用 ChatGPT 的图像生成能力直接生成图片文件。请严格参考我上传的完整展板，生成 4 张独立高清横向长条图片。任务不是重新设计，不是重新排版，不是四宫格，也不是把完整展板缩小放进去。请按原展板从上到下拆成 4 张：1 顶部区域，2 上中区域，3 下中区域，4 底部区域。每张图片只展示对应横向分块内容，4 张图上下拼接后应能完整还原原展板。严格保留原图文字、版式、模块位置、装饰、边框、色彩、IP人物形象、表情、服饰、比例和姿态。不要新增、删除、改字、改顺序、改版式。请直接输出 4 张实际图片，不要只回复文字。"
+}

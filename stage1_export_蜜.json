@@ -1,0 +1,14 @@
+{
+  "conversationUrl": "https://chatgpt.com/c/6a028597-60f8-83ea-a9ad-6b75cd42155d",
+  "outputDir": "C:/Users/Administrator/Desktop/从GPT会话保存_蜜_4张分块图",
+  "expectedCount": 4,
+  "filenames": [
+    "01_GPT会话生成图_顶部区域.png",
+    "02_GPT会话生成图_上中区域.png",
+    "03_GPT会话生成图_下中区域.png",
+    "04_GPT会话生成图_底部区域.png"
+  ],
+  "maxWaitMs": 600000,
+  "pollMs": 5000,
+  "initialWaitMs": 10000
+}

@@ -1,0 +1,17 @@
+{
+  "conversationUrl": "https://chatgpt.com/",
+  "outputDir": "C:/Users/Administrator/Desktop/第二步_逐块生图_块2_上中区域",
+  "expectedCount": 2,
+  "filenames": [
+    "02-1_GPT生成_上中区域_左半块.png",
+    "02-2_GPT生成_上中区域_右半块.png"
+  ],
+  "referenceImagePaths": [
+    "C:/Users/Administrator/Desktop/从GPT会话保存_蜜_4张分块图/02_GPT会话生成图_上中区域.png"
+  ],
+  "maxWaitMs": 1200000,
+  "pollMs": 10000,
+  "initialWaitMs": 8000,
+  "conversationUrlWaitMs": 90000,
+  "prompt": "请使用 ChatGPT 的图像生成能力直接生成图片文件。不要只回复文字，不要只说“左半块/右半块”。本次回复中必须实际出现 2 张可下载的生成图片。参考我上传的这张图片，它是完整展板的上中区域。请把这张图片按左右方向分成 2 张重新生成：第 1 张是左半块，第 2 张是右半块。任务不是重新设计不是重新排版。每张生成图只展示对应半块内容，左右两张拼接后应能还原原图。严格保留原图文字、排版、装饰、边框、色彩、人物形象。不要新增、删除、改字、改顺序。请直接输出 2 张图片：左半块、右半块。"
+}
